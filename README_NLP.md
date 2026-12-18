@@ -46,7 +46,3 @@ The question must come at the end of the prompt. Prefill stays quadratic, and ge
 ## Reproduce
 
 Open `snapkv_lab.ipynb` on Kaggle or Colab with a T4 and run all cells (it pins `transformers==4.57.6`; everything is seeded). The run writes `results.csv` and `passkey.png`.
-
-## AI usage disclosure
-
-Claude (Anthropic) helped with paper selection, explanations and code (notebook scaffold, baselines, tests, evaluation, ablation, diagnostics, plots) and drafted this README. My own work: … Chat transcript: …
